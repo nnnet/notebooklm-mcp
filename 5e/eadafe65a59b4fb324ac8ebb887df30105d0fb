@@ -1,0 +1,25 @@
+server.py
+  s_1b99a7ec9e9aa9::t_b07e685906d7d5 449-460
+  s_1b99a7ec9e9aa9::t_710e2efdcbcf45 27-33
+  s_1b99a7ec9e9aa9::t_1f50d1427045a3 1,3
+Dockerfile
+  s_1b99a7ec9e9aa9::t_619582a7a7cf80 1-28
+.dockerignore
+  s_1b99a7ec9e9aa9::t_daecf77d071920 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "5eeadafe65a59b4fb324ac8ebb887df30105d0fb",
+  "prompts": {},
+  "sessions": {
+    "s_1b99a7ec9e9aa9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5025e0d8-1d1b-4f97-8c52-eec971a58fbd",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "nnnet <21066097+nnnet@users.noreply.github.com>"
+    }
+  }
+}
