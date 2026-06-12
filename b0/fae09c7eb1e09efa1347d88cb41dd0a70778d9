@@ -1,0 +1,27 @@
+README.md
+  s_1b99a7ec9e9aa9::t_117b9ecaa73b74 7-18
+  s_1b99a7ec9e9aa9::t_743b62813c5414 395,397,402-463
+docs/iterative-research-workflow.md
+  s_1b99a7ec9e9aa9::t_dcd2a63081e06c 1-110
+tests/test_tools_registered.py
+  s_1b99a7ec9e9aa9::t_96af583a14a68c 1-70
+server.py
+  s_1b99a7ec9e9aa9::t_4aa75818695f7f 50-72
+  s_1b99a7ec9e9aa9::t_6227413a1d266f 198-423
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "b0fae09c7eb1e09efa1347d88cb41dd0a70778d9",
+  "prompts": {},
+  "sessions": {
+    "s_1b99a7ec9e9aa9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5025e0d8-1d1b-4f97-8c52-eec971a58fbd",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "nnnet <21066097+nnnet@users.noreply.github.com>"
+    }
+  }
+}
